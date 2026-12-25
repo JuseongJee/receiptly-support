@@ -40,15 +40,16 @@ li { margin: .4rem 0 }
 <ul><li>Receipts, currency exchange records and trips in your ledger</li>
 <li>Receipt photos, and photos and typed text that you have not yet added to the ledger</li>
 <li>App settings and exchange rates that were looked up</li>
-<li>Copies of the ledger. The app makes one when you turn on iCloud sync and when a new version of the app changes how the ledger is stored. They do not contain photos.</li></ul>
+<li>Copies of the ledger. The app makes one when you turn on iCloud sync and when a new version of the app changes how the ledger is stored. They do not contain photos. The app deletes a copy when you open the app more than two weeks after the copy was made.</li></ul>
 <p>Deleting the app also deletes what is kept on this iPhone. Your Claude key is in iCloud Keychain and is not deleted with it. If iCloud Backup is on for your iPhone, the backup made by Apple may include the app&#x27;s data.</p>
 <h2>iCloud sync</h2>
 <p>iCloud sync is off at first. If you turn it on in settings, the app stores the following in your private iCloud space and shares it between Receiptly on the Macs and iPhones where you turned on sync with the same Apple Account.</p>
 <ul><li>Receipts, currency exchange records and trips in your ledger</li>
 <li>Receipt photos. The original photo files are uploaded, so if a file contains the location where it was taken, that is uploaded too.</li>
 <li>Identifiers of receipts and exchange records you deleted in the app, and when you deleted them. The app assigns an identifier to each record. These are kept so that deleted records do not come back from another device.</li>
-<li>Identifiers of receipts that look like duplicates but that you marked 「둘 다 맞음」 (Both are correct), and when you marked them</li></ul>
-<p>Photos and text not yet added to the ledger and app settings are not uploaded. This space opens only with your account, and the developer cannot see it. It uses your iCloud storage.</p>
+<li>Identifiers of receipts that look like duplicates but that you marked 「둘 다 맞음」 (Both are correct), and when you marked them</li>
+<li>Your lists of categories, payment methods and currencies to choose from. They include the names of items you removed and when you changed them.</li></ul>
+<p>Photos and text not yet added to the ledger are not uploaded. No app settings other than these lists are uploaded. This space opens only with your account, and the developer cannot see it. It uses your iCloud storage.</p>
 <p>When sync is on, receipts added on other devices are also kept on this iPhone. Photos from other devices are downloaded when you open the receipt.</p>
 <h2>Camera and photos</h2>
 <p>The camera is used only to scan receipts. From the Photos app, Receiptly receives only the photos you pick and does not ask for access to your whole photo library. The photos you pick are copied into the app. If a photo file contains the location where it was taken, the location may be copied too.</p>
@@ -69,12 +70,16 @@ li { margin: .4rem 0 }
 <p>If you have a receipt in a foreign currency, the app looks up that day&#x27;s exchange rate on the internet. It sends only the currency and the date, not the store or the amount. Rates come from currency-api, delivered by jsDelivr, and from Frankfurter. As with any internet connection, these services can see your IP address.</p>
 <h2>Backup</h2>
 <p>If you choose a backup folder, the ledger and photos are saved to that folder. If you choose an online folder such as iCloud Drive, they are also stored with that service. If you do not choose a folder, the app makes no backup outside the app. If iCloud sync is on, receipts added on other devices are included in the backup, but photos this iPhone has not downloaded yet are not.</p>
+<p>Receipts and exchange records you delete in the app stay in the backup for two weeks so that you can restore them from 「지운 영수증」 (Deleted receipts) on the backup screen. After two weeks, the app removes their contents and photos from the backup folder when it backs up.</p>
 <h2>Stopping and deleting</h2>
 <ul><li>To stop sending receipts to Claude, remove the key in 「영수증 읽기」 (Reading receipts) in settings. The key stays in iCloud Keychain even after you delete the app, so remove it before deleting the app.</li>
-<li>You can delete receipts one at a time in the app. Copies of the ledger made earlier on this iPhone still contain them. Deleting the app deletes everything on this iPhone, including those copies.</li>
+<li>You can delete receipts one at a time in the app. Copies of the ledger made earlier on this iPhone still contain them until the app deletes the whole copy, when you open the app more than two weeks after the copy was made. Deleting the app deletes everything on this iPhone, including those copies.</li>
 <li>If iCloud sync is on, receipts you delete in the app are also deleted from iCloud and your other devices. Turning off sync or deleting the app does not by itself delete what is in iCloud or on other devices.</li>
-<li>To delete everything in iCloud, first turn off sync on all devices, then delete Receiptly&#x27;s data under iCloud storage management in the iPhone&#x27;s Settings app.</li>
-<li>What is in the backup folder remains after you delete a receipt in the app or delete the app. A receipt deleted in the app is only marked as deleted in the backup, and its contents and photos stay there. To remove them, use the Files app to delete the 「Receiptly Backup (iPhone)」 folder inside your backup folder. You cannot restore from that backup afterwards.</li>
+<li>To delete everything in iCloud, first turn off sync on all devices, then delete Receiptly&#x27;s data under iCloud storage management in the iPhone&#x27;s Settings app. We could not confirm whether this also deletes your lists of categories, payment methods and currencies.</li>
+<li>To remove a deleted receipt from the backup without waiting two weeks, choose it in 「지운 영수증」 on the backup screen and delete it completely. Its identifier and when you deleted it stay in the backup, and so does the page identifier if it came from Notion. These are kept so that it does not come back.</li>
+<li>If you also back up on a Mac or another iPhone, the app on that device removes deleted receipts from its own backup. The two weeks start when that device learns of the deletion. Snapshots made on a Mac with 「지금 백업」 (Back up now) keep them until you delete them completely on the Mac or delete the snapshot.</li>
+<li>After you stop backing up or delete the app, the app no longer changes the backup folder, so what was there remains. To remove everything, use the Files app to delete the 「Receiptly Backup (iPhone)」 folder inside your backup folder. You cannot restore from that backup afterwards.</li>
+<li>If the folder is online, such as in iCloud Drive, that service may keep deleted files for a while.</li>
 <li>To have data already sent to Anthropic deleted, you need to ask Anthropic. The developer can neither see nor delete that data.</li></ul>
 <h2>What the developer receives</h2>
 <ul><li>If you send an email, the developer receives your email address and what you write. It is used only to answer you and is deleted if you ask. The mailbox is on Google&#x27;s Gmail.</li>
