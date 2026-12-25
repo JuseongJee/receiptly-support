@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receiptly Support</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --back: #fff; --soft: #6e6e73; --link: #0058b0; --line: #d2d2d7 }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f5f5f7; --back: #161618; --soft: #a1a1a6; --link: #6cb4ff; --line: #3a3a3c }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; background: var(--back); color: var(--text);
+  font: 1.0625rem/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  word-break: keep-all; overflow-wrap: anywhere
+}
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
+nav a:last-child { margin-left: auto }
+nav [aria-current] { color: var(--text); font-weight: 600; text-decoration: none }
+a { color: var(--link) }
+h1 { margin: 2rem 0 1.25rem; font-size: 1.875rem; line-height: 1.3 }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; line-height: 1.4 }
+p, ul { margin: .75rem 0 }
+ul { padding-left: 1.25rem }
+li { margin: .4rem 0 }
+</style>
+</head>
+<body>
+<nav>
+<a href="../en/" aria-current=page>Support</a>
+<a href="../privacy/en/">Privacy Policy</a>
+<a href="../" lang="ko" hreflang="ko">한국어</a>
+</nav>
+<main>
+<h1>Receiptly Support</h1>
+<p>Receiptly is an iPhone app that collects your receipts into a ledger. You can scan a receipt, pick a photo, or type what you paid. You review and correct what the app reads before it goes into the ledger. Receiptly requires iOS 27 or later. The app is in Korean, so its button and screen names are shown here in Korean.</p>
+<h2>The app cannot read a receipt, or reads it wrong</h2>
+<ul><li>Open 「영수증 읽기」 (Reading receipts) in the app&#x27;s settings to see whether on-device AI is available. If it is off, turn on Apple Intelligence in the iPhone&#x27;s Settings app. On an iPhone that does not support Apple Intelligence, the app needs a Claude key to read receipts.</li>
+<li>You can correct any wrong field before adding the receipt to the ledger, and you can open the receipt and edit it afterwards.</li>
+<li>If you add your own Claude API key in 「영수증 읽기」, Claude reads again the receipts that on-device AI cannot read or is unsure about. The photo or the text you typed is then sent to Anthropic, and usage is billed to the account that owns the key.</li></ul>
+<h2>The camera does not open</h2>
+<p>Allow camera access for Receiptly in the iPhone&#x27;s Settings app. You can still pick photos you have already taken without the camera.</p>
+<h2>I want to use Receiptly on more than one device</h2>
+<p>Turn on 「iCloud 동기화」 (iCloud sync) in the app&#x27;s settings. Turn it on once on each device, using the same Apple Account. After that, anything you add, edit or delete on one device changes on the others too.</p>
+<h2>I want to back up my ledger</h2>
+<ul><li>Open 「백업」 (Backup) in the app&#x27;s settings and choose a folder. The app then backs up the ledger with its photos whenever the ledger changes. Photos added on another device that this iPhone has not downloaded yet are not included. If you choose a folder in iCloud Drive, you can restore what was backed up even if you lose your iPhone.</li>
+<li>To restore, choose the backup folder on the same screen. The app adds only what is missing from the current ledger, and shows you what will be added first.</li></ul>
+<h2>Can I get back a deleted receipt?</h2>
+<p>No. A receipt you delete in the app is also marked as deleted in the backup, so restoring skips it. Its contents and photos remain in the files in the backup folder.</p>
+<h2>Contact</h2>
+<p>Write to <a href="mailto:koro.app.help@gmail.com">koro.app.help@gmail.com</a>. It helps to include your iPhone model, your iOS version, and what you were doing when the problem happened. If you attach a receipt photo or a screenshot, please cover anything you do not want to share, such as card numbers. Do not send your Claude API key.</p>
+</main>
+</body>
+</html>

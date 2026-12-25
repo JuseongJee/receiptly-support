@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receiptly 지원</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --back: #fff; --soft: #6e6e73; --link: #0058b0; --line: #d2d2d7 }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f5f5f7; --back: #161618; --soft: #a1a1a6; --link: #6cb4ff; --line: #3a3a3c }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; background: var(--back); color: var(--text);
+  font: 1.0625rem/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  word-break: keep-all; overflow-wrap: anywhere
+}
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
+nav a:last-child { margin-left: auto }
+nav [aria-current] { color: var(--text); font-weight: 600; text-decoration: none }
+a { color: var(--link) }
+h1 { margin: 2rem 0 1.25rem; font-size: 1.875rem; line-height: 1.3 }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; line-height: 1.4 }
+p, ul { margin: .75rem 0 }
+ul { padding-left: 1.25rem }
+li { margin: .4rem 0 }
+</style>
+</head>
+<body>
+<nav>
+<a href="./" aria-current=page>지원</a>
+<a href="privacy/">개인정보 처리방침</a>
+<a href="en/" lang="en" hreflang="en">English</a>
+</nav>
+<main>
+<h1>Receiptly 지원</h1>
+<p>Receiptly 는 영수증을 찍거나, 사진에서 고르거나, 글로 적어 장부로 모으는 아이폰 앱입니다. 앱이 읽은 내용을 보고 고친 뒤 장부에 넣습니다. iOS 27 이상에서 씁니다.</p>
+<h2>영수증을 읽지 못하거나 틀리게 읽습니다</h2>
+<ul><li>앱의 설정에서 「영수증 읽기」 를 열면 기기 안 AI 를 쓸 수 있는지 나옵니다. 꺼져 있으면 아이폰의 설정 앱에서 Apple Intelligence 를 켜 주십시오. Apple Intelligence 를 지원하지 않는 아이폰에서는 Claude 키를 넣어야 앱이 영수증을 읽습니다.</li>
+<li>틀리게 읽은 칸은 장부에 넣기 전에 고칠 수 있고 넣은 뒤에도 영수증을 열어 고칠 수 있습니다.</li>
+<li>「영수증 읽기」 에서 자기 Claude API 키를 넣으면 기기 안 AI 가 읽지 못하거나 확실하지 않은 영수증을 Claude 가 다시 읽습니다. 이때 영수증의 사진이나 적은 말이 Anthropic 으로 가고, 요금은 넣은 키의 계정에 청구됩니다.</li></ul>
+<h2>카메라가 열리지 않습니다</h2>
+<p>아이폰의 설정 앱에서 Receiptly 의 카메라를 켜 주십시오. 이미 찍어 둔 사진은 카메라 없이 고를 수 있습니다.</p>
+<h2>다른 기기와 함께 쓰고 싶습니다</h2>
+<p>앱의 설정에서 「iCloud 동기화」 를 켭니다. 함께 쓸 기기마다 같은 Apple 계정으로 한 번씩 켜 주십시오. 켜면 한 기기에서 넣고 고치고 지운 것이 다른 기기에도 그대로 반영됩니다.</p>
+<h2>장부를 백업하고 싶습니다</h2>
+<ul><li>앱의 설정에서 「백업」 을 열고 폴더를 고르면 장부가 바뀔 때마다 사진과 함께 백업합니다. 다른 기기에서 넣어 이 아이폰으로 아직 받지 않은 사진은 들어가지 않습니다. iCloud Drive 의 폴더를 고르면 아이폰을 잃어버려도 백업한 것을 되살릴 수 있습니다.</li>
+<li>되살릴 때는 같은 화면에서 백업한 폴더를 고릅니다. 지금 장부에 없는 것만 더하고, 더하기 전에 무엇이 들어오는지 보여 줍니다.</li></ul>
+<h2>지운 영수증을 되돌릴 수 있습니까</h2>
+<p>되돌릴 수 없습니다. 앱에서 지운 영수증은 백업에도 지웠다는 표시가 남아 되살리기에서 빠집니다. 백업 폴더의 파일에는 그 내용과 사진이 남아 있습니다.</p>
+<h2>문의</h2>
+<p><a href="mailto:koro.app.help@gmail.com">koro.app.help@gmail.com</a> 으로 보내 주십시오. 아이폰의 기종과 iOS 버전, 무엇을 하다가 어떻게 되었는지를 적어 주시면 원인을 찾기 쉽습니다. 영수증 사진이나 화면을 붙일 때는 카드 번호처럼 알리고 싶지 않은 것을 가려 주십시오. Claude API 키는 보내지 마십시오.</p>
+</main>
+</body>
+</html>

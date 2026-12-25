@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receiptly Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --back: #fff; --soft: #6e6e73; --link: #0058b0; --line: #d2d2d7 }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f5f5f7; --back: #161618; --soft: #a1a1a6; --link: #6cb4ff; --line: #3a3a3c }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; background: var(--back); color: var(--text);
+  font: 1.0625rem/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  word-break: keep-all; overflow-wrap: anywhere
+}
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
+nav a:last-child { margin-left: auto }
+nav [aria-current] { color: var(--text); font-weight: 600; text-decoration: none }
+a { color: var(--link) }
+h1 { margin: 2rem 0 1.25rem; font-size: 1.875rem; line-height: 1.3 }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; line-height: 1.4 }
+p, ul { margin: .75rem 0 }
+ul { padding-left: 1.25rem }
+li { margin: .4rem 0 }
+</style>
+</head>
+<body>
+<nav>
+<a href="../../en/">Support</a>
+<a href="../../privacy/en/" aria-current=page>Privacy Policy</a>
+<a href="../../privacy/" lang="ko" hreflang="ko">한국어</a>
+</nav>
+<main>
+<h1>Receiptly Privacy Policy</h1>
+<p>Receiptly does not send your receipts or personal information to its developer. The developer runs no server and no accounts for this app, and the app contains no advertising or analytics tools. Your data stays on this iPhone, and also goes to iCloud, Claude or a backup folder if you turn on iCloud sync, add a Claude key or choose that folder. If you have a receipt in a foreign currency, the app sends the currency and the date to look up the exchange rate.</p>
+<p>Last updated: 2026-12-25</p>
+<h2>What is kept on this iPhone</h2>
+<ul><li>Receipts, currency exchange records and trips in your ledger</li>
+<li>Receipt photos, and photos and typed text that you have not yet added to the ledger</li>
+<li>App settings and exchange rates that were looked up</li>
+<li>Copies of the ledger. The app makes one when you turn on iCloud sync and when a new version of the app changes how the ledger is stored. They do not contain photos.</li></ul>
+<p>Deleting the app also deletes what is kept on this iPhone. Your Claude key is in iCloud Keychain and is not deleted with it. If iCloud Backup is on for your iPhone, the backup made by Apple may include the app&#x27;s data.</p>
+<h2>iCloud sync</h2>
+<p>iCloud sync is off at first. If you turn it on in settings, the app stores the following in your private iCloud space and shares it between Receiptly on the Macs and iPhones where you turned on sync with the same Apple Account.</p>
+<ul><li>Receipts, currency exchange records and trips in your ledger</li>
+<li>Receipt photos. The original photo files are uploaded, so if a file contains the location where it was taken, that is uploaded too.</li>
+<li>Identifiers of receipts and exchange records you deleted in the app, and when you deleted them. The app assigns an identifier to each record. These are kept so that deleted records do not come back from another device.</li>
+<li>Identifiers of receipts that look like duplicates but that you marked 「둘 다 맞음」 (Both are correct), and when you marked them</li></ul>
+<p>Photos and text not yet added to the ledger and app settings are not uploaded. This space opens only with your account, and the developer cannot see it. It uses your iCloud storage.</p>
+<p>When sync is on, receipts added on other devices are also kept on this iPhone. Photos from other devices are downloaded when you open the receipt.</p>
+<h2>Camera and photos</h2>
+<p>The camera is used only to scan receipts. From the Photos app, Receiptly receives only the photos you pick and does not ask for access to your whole photo library. The photos you pick are copied into the app. If a photo file contains the location where it was taken, the location may be copied too.</p>
+<h2>Reading receipts</h2>
+<p>Receipts are first read on this iPhone with Apple Intelligence. If you do not add a Claude key, no photos or typed text leave the device for the purpose of reading receipts.</p>
+<h2>When you add a Claude key</h2>
+<p>If you add your own Claude API key in settings, receipts are sent to Claude, a service of the US company Anthropic, in these cases.</p>
+<ul><li>When on-device AI is unavailable or its answer is uncertain</li>
+<li>When you tap 「Claude 로 다시 읽기」 (Read again with Claude)</li></ul>
+<p>The following is sent.</p>
+<ul><li>The photo or typed text of that receipt. The photo is sent as a smaller image, without file information such as the location where it was taken.</li>
+<li>Today&#x27;s date and time, and the names of your categories and payment methods</li>
+<li>For typed text, the names and dates of your trips</li></ul>
+<p>The contents of other receipts already in your ledger are not sent.</p>
+<p>The data goes directly from the app to Anthropic. Because your key is used, the Anthropic terms that apply to the account that owns the key apply. Anthropic states that by default it deletes data received through its API within 30 days and does not use it to train its models. It may keep data longer when a violation of its usage policy is suspected or when the law requires it. For details, see Anthropic&#x27;s <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">retention information</a> and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">training information</a>.</p>
+<p>The key is kept in iCloud Keychain, and the app uses it only to call Anthropic. Receiptly on your other iPhones that use iCloud Keychain with the same Apple Account also uses this key to send receipts to Claude. If you remove the key on one iPhone, it is removed from the others too.</p>
+<h2>Exchange rates</h2>
+<p>If you have a receipt in a foreign currency, the app looks up that day&#x27;s exchange rate on the internet. It sends only the currency and the date, not the store or the amount. Rates come from currency-api, delivered by jsDelivr, and from Frankfurter. As with any internet connection, these services can see your IP address.</p>
+<h2>Backup</h2>
+<p>If you choose a backup folder, the ledger and photos are saved to that folder. If you choose an online folder such as iCloud Drive, they are also stored with that service. If you do not choose a folder, the app makes no backup outside the app. If iCloud sync is on, receipts added on other devices are included in the backup, but photos this iPhone has not downloaded yet are not.</p>
+<h2>Stopping and deleting</h2>
+<ul><li>To stop sending receipts to Claude, remove the key in 「영수증 읽기」 (Reading receipts) in settings. The key stays in iCloud Keychain even after you delete the app, so remove it before deleting the app.</li>
+<li>You can delete receipts one at a time in the app. Copies of the ledger made earlier on this iPhone still contain them. Deleting the app deletes everything on this iPhone, including those copies.</li>
+<li>If iCloud sync is on, receipts you delete in the app are also deleted from iCloud and your other devices. Turning off sync or deleting the app does not by itself delete what is in iCloud or on other devices.</li>
+<li>To delete everything in iCloud, first turn off sync on all devices, then delete Receiptly&#x27;s data under iCloud storage management in the iPhone&#x27;s Settings app.</li>
+<li>What is in the backup folder remains after you delete a receipt in the app or delete the app. A receipt deleted in the app is only marked as deleted in the backup, and its contents and photos stay there. To remove them, use the Files app to delete the 「Receiptly Backup (iPhone)」 folder inside your backup folder. You cannot restore from that backup afterwards.</li>
+<li>To have data already sent to Anthropic deleted, you need to ask Anthropic. The developer can neither see nor delete that data.</li></ul>
+<h2>What the developer receives</h2>
+<ul><li>If you send an email, the developer receives your email address and what you write. It is used only to answer you and is deleted if you ask. The mailbox is on Google&#x27;s Gmail.</li>
+<li>If you have set your iPhone to share analytics with app developers, Apple may pass the app&#x27;s crash reports and usage statistics to the developer.</li></ul>
+<h2>Web pages</h2>
+<p>This policy and the support page are hosted on GitHub Pages, a service of GitHub. When you open them, GitHub may record your IP address. The developer does not receive those records and has not added cookies or visitor analytics to the pages.</p>
+<h2>Children</h2>
+<p>Receiptly is not directed at children.</p>
+<h2>Changes to this policy</h2>
+<p>When the way the app handles data changes, this policy and the date above are updated.</p>
+<h2>Contact</h2>
+<p>Write to <a href="mailto:koro.app.help@gmail.com">koro.app.help@gmail.com</a>.</p>
+</main>
+</body>
+</html>
