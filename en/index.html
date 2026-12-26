@@ -34,17 +34,21 @@ li { margin: .4rem 0 }
 </nav>
 <main>
 <h1>Receiptly Support</h1>
-<p>Receiptly is an iPhone app that collects your receipts into a ledger. You can scan a receipt, pick a photo, or type what you paid. You review and correct what the app reads before it goes into the ledger. Receiptly requires iOS 27 or later. The app is in Korean, so its button and screen names are shown here in Korean.</p>
+<p>Receiptly is an iPhone app that collects your receipts into a ledger. You can scan a receipt, pick a photo, share one from another app, or type what you paid. You review and correct what the app reads before it goes into the ledger. Receiptly requires iOS 27 or later. The app is in Korean, so its button and screen names are shown here in Korean.</p>
 <h2>The app cannot read a receipt, or reads it wrong</h2>
 <ul><li>Open 「영수증 읽기」 (Reading receipts) in the app&#x27;s settings to see whether on-device AI is available. If it is off, turn on Apple Intelligence in the iPhone&#x27;s Settings app. On an iPhone that does not support Apple Intelligence, the app needs a Claude key to read receipts.</li>
 <li>You can correct any wrong field before adding the receipt to the ledger, and you can open the receipt and edit it afterwards.</li>
 <li>If you add your own Claude API key in 「영수증 읽기」, Claude reads again the receipts that on-device AI cannot read or is unsure about. The photo or the text you typed is then sent to Anthropic, and usage is billed to the account that owns the key.</li></ul>
 <h2>The camera does not open</h2>
 <p>Allow camera access for Receiptly in the iPhone&#x27;s Settings app. You can still pick photos you have already taken without the camera.</p>
-<h2>A photo I picked was not added</h2>
-<p>If you pick a photo the app has already received, the app leaves it out and tells you how many photos it left out. To add it once more, tap 「그래도 넣기」 (Add anyway) in that message.</p>
+<h2>I want to send a receipt straight from another app</h2>
+<ul><li>Select the receipt in Photos or Files and tap Receiptly in the share menu. You can send several photos and PDFs at once. If Receiptly is not shown, choose it from More at the end of the row of app icons.</li>
+<li>When you next open Receiptly, what you sent is waiting in 「넣기 전」 (Not yet added), and the app starts reading it then.</li>
+<li>The app reads PDFs only if you have added a Claude key. Without a key, you can type in the details yourself.</li></ul>
+<h2>A photo I picked or sent was not added</h2>
+<p>If you pick or send a photo the app has already received, the app leaves it out and tells you how many photos it left out. To add it once more, tap 「그래도 넣기」 (Add anyway) in that message.</p>
 <h2>The app does not ask whether to delete the originals in Photos</h2>
-<p>Open 「사진」 (Photos) in the app&#x27;s settings and check that the question is turned on. If access to your photos is off, or only some photos are allowed, that screen says so. Tap 「설정 열기」 (Open Settings) and change photo access to Full Access, and the app will ask again. If you chose 「그대로 두기」 (Keep) for an original, the app does not ask about it until you pick that photo again. The app also does not ask about photos you edited in Photos after adding them, because they differ from the ones in the ledger. If you delete the original of a Live Photo, the ledger keeps the still photo and the video recorded with it is deleted.</p>
+<p>Open 「사진」 (Photos) in the app&#x27;s settings and check that the question is turned on. If access to your photos is off, or only some photos are allowed, that screen says so. Tap 「설정 열기」 (Open Settings) and change photo access to Full Access, and the app will ask again. If you chose 「그대로 두기」 (Keep) for an original, the app does not ask about it until you pick or send that photo again. The app also does not ask about photos you edited in Photos after adding them, because they differ from the ones in the ledger. For a photo you sent from the share menu, the app can find the original only with Full Access, and it does not ask if the photo has no record of when it was taken or if there are several identical copies. If you delete the original of a Live Photo, the ledger keeps the still photo and the video recorded with it is deleted.</p>
 <h2>I want to use Receiptly on more than one device</h2>
 <p>Turn on 「iCloud 동기화」 (iCloud sync) in the app&#x27;s settings. Turn it on once on each device, using the same Apple Account. After that, anything you add, edit or delete on one device changes on the others too.</p>
 <h2>I want to back up my ledger</h2>
