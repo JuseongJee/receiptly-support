@@ -38,7 +38,7 @@ li { margin: .4rem 0 }
 <h2>The app cannot read a receipt, or reads it wrong</h2>
 <ul><li>Open 「영수증 읽기」 (Reading receipts) in the app&#x27;s settings to see whether on-device AI is available. If it is off, turn on Apple Intelligence in the iPhone&#x27;s Settings app. On an iPhone that does not support Apple Intelligence, the app needs a Claude key to read receipts.</li>
 <li>You can correct any wrong field before adding the receipt to the ledger, and you can open the receipt and edit it afterwards.</li>
-<li>If you add your own Claude API key in 「영수증 읽기」, Claude reads again the receipts that on-device AI cannot read or is unsure about. The photo or the text you typed is then sent to Anthropic, and usage is billed to the account that owns the key.</li></ul>
+<li>If you add your own Claude API key in 「영수증 읽기」, Claude reads again the receipts that on-device AI cannot read or is unsure about. The photo or the text you typed is then sent to Anthropic, and usage is billed to the account that owns the key. A question about your ledger that the app cannot understand is sent in the same way, and a request to change or delete receipts in your ledger is always sent.</li></ul>
 <h2>The camera does not open</h2>
 <p>Allow camera access for Receiptly in the iPhone&#x27;s Settings app. You can still pick photos you have already taken without the camera.</p>
 <h2>I want to send a receipt straight from another app</h2>
@@ -55,7 +55,7 @@ li { margin: .4rem 0 }
 <ul><li>Open 「백업」 (Backup) in the app&#x27;s settings and choose a folder. The app then backs up the ledger with its photos whenever the ledger changes. Photos added on another device that this iPhone has not downloaded yet are not included. If you choose a folder in iCloud Drive, you can restore what was backed up even if you lose your iPhone.</li>
 <li>To restore, choose the backup folder on the same screen. The app adds only what is missing from the current ledger, and shows you what will be added first.</li></ul>
 <h2>Can I get back a deleted receipt?</h2>
-<p>Yes, for two weeks after you delete it, if you were backing up. Open 「백업」 in the app&#x27;s settings, then choose the receipt in 「지운 영수증」 (Deleted receipts) and restore it. After two weeks, or if you delete it completely there, its contents and photos are removed from the backup folder and you cannot get it back. If you have not chosen a backup folder, a deleted receipt cannot be restored.</p>
+<p>Until the app closes, you can bring it back with 「되돌리기」 (Undo) at the top of the ledger screens. Switching to another app is fine, but if iOS closes the app in the background, you can no longer undo. If you were backing up, you can also restore it for two weeks after you delete it, even after the app has closed. Open 「백업」 in the app&#x27;s settings, then choose the receipt in 「지운 영수증」 (Deleted receipts) and restore it. After two weeks, or if you delete it completely there, its contents and photos are removed from the backup folder and you cannot get it back. If you have not chosen a backup folder, a deleted receipt cannot be restored after the app has closed.</p>
 <h2>Contact</h2>
 <p>Write to <a href="mailto:koro.app.help@gmail.com">koro.app.help@gmail.com</a>. It helps to include your iPhone model, your iOS version, and what you were doing when the problem happened. If you attach a receipt photo or a screenshot, please cover anything you do not want to share, such as card numbers. Do not send your Claude API key.</p>
 </main>
